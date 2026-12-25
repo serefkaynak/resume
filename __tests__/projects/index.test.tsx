@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import "@testing-library/jest-dom"
-import Projects from "../../components/projects";
+import Projects, { projectsArr } from "../../components/projects";
 
 describe("Projects component", () => {
   beforeEach(() => {
@@ -16,6 +16,6 @@ describe("Projects component", () => {
   })
   it("All expected projects are in the document", () => {
     const projectTiles = screen.getAllByTestId("project-tile")
-    expect(projectTiles).toHaveLength(4)
+    expect(projectTiles).toHaveLength(projectsArr.length)
   })
 })

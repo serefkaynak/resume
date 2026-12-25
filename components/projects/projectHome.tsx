@@ -5,7 +5,7 @@ interface ProjectHomeProps {
   imgSrc: string
   title: string
   blurb: string
-  link: string
+  link?: string
 }
 
 export default function ProjectHome(props: ProjectHomeProps) {

@@ -3,7 +3,7 @@ import ProjectTile from "./projectTile";
 
 const headInfo = {
   headline: "My Projects",
-  text: "Here are some of the projects I have worked on. I have worked on a lot of projects, but these are the ones I am most proud of. I worked with React, Typescript, and Tailwind CSS."
+  text: "Here are some of the projects I have worked on. I have worked on a lot of projects, but these are the ones I am most proud of. They range from React and TypeScript web apps to a native macOS app built with SwiftUI."
 }
 
 export const projectsArr: {
@@ -11,8 +11,28 @@ export const projectsArr: {
   imgSrc: string
   title: string
   blurb: string
-  link: string
+  link?: string
 }[] = [
+  {
+    id: 3,
+    imgSrc: '/images/tasktalk.png',
+    title: "TaskTalk",
+    blurb: "TaskTalk is a team chat where messages turn into tasks. Built with Next.js, React, TypeScript, Redux Toolkit, Firebase and Cloudflare Workers.",
+    link: "https://tasktalk.io/"
+  },
+  {
+    id: 4,
+    imgSrc: '/images/aitokenbar.png',
+    title: "AI Token Bar",
+    blurb: "AI Token Bar is an open-source macOS menu bar app showing token usage, plan limits and cost for Claude, ChatGPT, Copilot and more. Built in SwiftUI.",
+    link: "https://serefkaynak.github.io/AITokenBar/"
+  },
+  {
+    id: 5,
+    imgSrc: '/images/stepwave.png',
+    title: "Stepwave",
+    blurb: "Stepwave detects motion at home from WiFi signal swings, with no camera or extra hardware. TypeScript and Node.js on macOS, Windows and Linux."
+  },
   {
     id: 0,
     imgSrc: '/images/project.png',
